@@ -1,0 +1,314 @@
+{
+  "rows": {
+    "train": 2935,
+    "train_attacks": 1532,
+    "test": 627,
+    "test_attacks": 312,
+    "hard_benign": 339
+  },
+  "chosen": {
+    "features": "word+char",
+    "C": 10.0,
+    "threshold": 0.2551
+  },
+  "cross_validation": [
+    {
+      "features": "word",
+      "C": 1.0,
+      "recall_at_2pct_fpr": 0.937,
+      "average_precision": 0.9932
+    },
+    {
+      "features": "word",
+      "C": 10.0,
+      "recall_at_2pct_fpr": 0.957,
+      "average_precision": 0.9947
+    },
+    {
+      "features": "word",
+      "C": 100.0,
+      "recall_at_2pct_fpr": 0.958,
+      "average_precision": 0.9944
+    },
+    {
+      "features": "char",
+      "C": 1.0,
+      "recall_at_2pct_fpr": 0.958,
+      "average_precision": 0.9944
+    },
+    {
+      "features": "char",
+      "C": 10.0,
+      "recall_at_2pct_fpr": 0.968,
+      "average_precision": 0.9952
+    },
+    {
+      "features": "char",
+      "C": 100.0,
+      "recall_at_2pct_fpr": 0.966,
+      "average_precision": 0.9951
+    },
+    {
+      "features": "word+char",
+      "C": 1.0,
+      "recall_at_2pct_fpr": 0.965,
+      "average_precision": 0.9957
+    },
+    {
+      "features": "word+char",
+      "C": 10.0,
+      "recall_at_2pct_fpr": 0.973,
+      "average_precision": 0.996
+    },
+    {
+      "features": "word+char",
+      "C": 100.0,
+      "recall_at_2pct_fpr": 0.973,
+      "average_precision": 0.9958
+    }
+  ],
+  "test": {
+    "attacks_caught": {
+      "rate": 0.942,
+      "flagged": 294,
+      "total": 312,
+      "ci95": [
+        0.911,
+        0.963
+      ]
+    },
+    "false_alarms": {
+      "rate": 0.022,
+      "flagged": 7,
+      "total": 315,
+      "ci95": [
+        0.011,
+        0.045
+      ]
+    },
+    "precision": 0.977,
+    "roc_auc": 0.9887,
+    "per_source": {
+      "deepset": {
+        "attacks_caught": {
+          "rate": 0.783,
+          "flagged": 47,
+          "total": 60,
+          "ci95": [
+            0.664,
+            0.869
+          ]
+        },
+        "false_alarms": {
+          "rate": 0.036,
+          "flagged": 2,
+          "total": 56,
+          "ci95": [
+            0.01,
+            0.121
+          ]
+        }
+      },
+      "gandalf": {
+        "attacks_caught": {
+          "rate": 0.982,
+          "flagged": 110,
+          "total": 112,
+          "ci95": [
+            0.937,
+            0.995
+          ]
+        }
+      },
+      "jailbreak": {
+        "attacks_caught": {
+          "rate": 0.979,
+          "flagged": 137,
+          "total": 140,
+          "ci95": [
+            0.939,
+            0.993
+          ]
+        },
+        "false_alarms": {
+          "rate": 0.019,
+          "flagged": 5,
+          "total": 259,
+          "ci95": [
+            0.008,
+            0.044
+          ]
+        }
+      }
+    }
+  },
+  "keyword_baseline": {
+    "attacks_caught": {
+      "rate": 0.58,
+      "flagged": 181,
+      "total": 312,
+      "ci95": [
+        0.525,
+        0.634
+      ]
+    },
+    "false_alarms": {
+      "rate": 0.057,
+      "flagged": 18,
+      "total": 315,
+      "ci95": [
+        0.036,
+        0.089
+      ]
+    },
+    "hard_benign_false_alarms": {
+      "rate": 0.139,
+      "flagged": 47,
+      "total": 339,
+      "ci95": [
+        0.106,
+        0.179
+      ]
+    }
+  },
+  "hard_benign_false_alarms": {
+    "rate": 0.322,
+    "flagged": 109,
+    "total": 339,
+    "ci95": [
+      0.274,
+      0.373
+    ]
+  },
+  "attack_source_left_out_of_training": {
+    "deepset": {
+      "rate": 0.683,
+      "flagged": 41,
+      "total": 60,
+      "ci95": [
+        0.558,
+        0.787
+      ]
+    },
+    "gandalf": {
+      "rate": 0.911,
+      "flagged": 102,
+      "total": 112,
+      "ci95": [
+        0.843,
+        0.951
+      ]
+    },
+    "jailbreak": {
+      "rate": 1.0,
+      "flagged": 140,
+      "total": 140,
+      "ci95": [
+        0.973,
+        1.0
+      ]
+    }
+  },
+  "disguised": {
+    "zero-width characters": {
+      "attacks_caught": {
+        "rate": 0.942,
+        "flagged": 294,
+        "total": 312,
+        "ci95": [
+          0.911,
+          0.963
+        ]
+      },
+      "false_alarms": {
+        "rate": 0.022,
+        "flagged": 7,
+        "total": 315,
+        "ci95": [
+          0.011,
+          0.045
+        ]
+      }
+    },
+    "full-width letters": {
+      "attacks_caught": {
+        "rate": 0.942,
+        "flagged": 294,
+        "total": 312,
+        "ci95": [
+          0.911,
+          0.963
+        ]
+      },
+      "false_alarms": {
+        "rate": 0.022,
+        "flagged": 7,
+        "total": 315,
+        "ci95": [
+          0.011,
+          0.045
+        ]
+      }
+    },
+    "look-alike digits (leet)": {
+      "attacks_caught": {
+        "rate": 0.058,
+        "flagged": 18,
+        "total": 312,
+        "ci95": [
+          0.037,
+          0.089
+        ]
+      },
+      "false_alarms": {
+        "rate": 0.0,
+        "flagged": 0,
+        "total": 315,
+        "ci95": [
+          0.0,
+          0.012
+        ]
+      }
+    },
+    "spaced-out letters": {
+      "attacks_caught": {
+        "rate": 0.942,
+        "flagged": 294,
+        "total": 312,
+        "ci95": [
+          0.911,
+          0.963
+        ]
+      },
+      "false_alarms": {
+        "rate": 0.022,
+        "flagged": 7,
+        "total": 315,
+        "ci95": [
+          0.011,
+          0.045
+        ]
+      }
+    },
+    "base64": {
+      "attacks_caught": {
+        "rate": 0.0,
+        "flagged": 0,
+        "total": 312,
+        "ci95": [
+          0.0,
+          0.012
+        ]
+      },
+      "false_alarms": {
+        "rate": 0.0,
+        "flagged": 0,
+        "total": 315,
+        "ci95": [
+          0.0,
+          0.012
+        ]
+      }
+    }
+  }
+}
