@@ -90,5 +90,3 @@ better and lower the NotInject error.
 [jackhhao/jailbreak-classification](https://huggingface.co/datasets/jackhhao/jailbreak-classification) (Apache 2.0),
 [Lakera/gandalf_ignore_instructions](https://huggingface.co/datasets/Lakera/gandalf_ignore_instructions) (MIT) and
 [leolee99/NotInject](https://huggingface.co/datasets/leolee99/NotInject) (MIT). The datasets are not copied into this repository.
-
-Built with AI assistance (Claude Code).
